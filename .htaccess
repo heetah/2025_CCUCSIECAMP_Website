@@ -1,0 +1,12 @@
+# 安全設置
+<IfModule mod_headers.c>
+    Header always append X-Frame-Options SAMEORIGIN
+    Header always append X-XSS-Protection "1; mode=block"
+    Header always append X-Content-Type-Options nosniff
+</IfModule>
+
+# 禁止訪問日誌文件
+<FilesMatch "^search_log\.txt$">
+    Order Deny,Allow
+    Deny from all
+</FilesMatch> 

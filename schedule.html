@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17049495243">
+    </script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'AW-17049495243');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+    <title>課程內容 - 黑神話:悟Code</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+    <style>
+        .hidden {
+            display: none; /* 隱藏元素 */
+        }
+        .text-typing-delayed {
+            opacity: 0; /* 初始隱藏 */
+            transition: opacity 0.5s ease; /* 添加過渡效果 */
+        }
+        .text-typing-delayed.visible {
+            opacity: 1; /* 顯示效果 */
+        }
+        /* 新增 hover 效果 */
+        .course-item {
+            background: linear-gradient(to right, #ffcccc, #ffebcc, #ffffcc, #ccffcc, #ccffff, #ccccff, #e6ccff); /* 淺色漸層 */
+            transition: background-position 0.3s ease; /* 添加過渡效果 */
+            background-size: 200% 100%; /* 增加背景大小以便於移動效果 */
+        }
+        .course-item:hover {
+            background-position: right; /* 懸停時改變背景位置 */
+        }
+        .course-introduction {
+            background-image: url('imgs/course-bg.jpg'); /* 替換為實際的圖片 URL */
+            background-size: cover; /* 使背景圖片覆蓋整個區域 */
+            background-position: center; /* 使背景圖片居中 */
+            padding: 50px 0; /* 添加內邊距以增加可讀性 */
+            color: white; /* 調整文字顏色以提高可讀性 */
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container containerNAV">
+        <a class="navbar-brand invisibleTITLE" href="index.html" style="color: black;">黑神話:悟Code</a>
+        <a class="titlePNG" href="index.html"><img src='imgs\wordTitle.png' alt="黑神話:悟Code"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="news.html">最新消息</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">關於營隊</a></li>
+              <li class="nav-item"><a class="nav-link" href="schedule.html">課程內容</a></li>
+              <li class="nav-item"><a class="nav-link" href="signup.html">報名資訊</a></li>
+              <li class="nav-item"><a class="nav-link" href="search.html">錄取查詢</a></li>
+              <li class="nav-item"><a class="nav-link" href="sponsor.html">贊助店家</a></li>
+              <li class="nav-item"><a class="nav-link" href="https://www.facebook.com/SUMMER.CCUCSIECamp" class="facebook-linkNAV" target="_blank">
+                  <img src="https://i.pinimg.com/736x/7c/2c/f7/7c2cf7fffef6911e76be29bae2c8fb1f.jpg" alt="Facebook" class="facebook-iconNAV"></a></li>
+              <li class="nav-item"><a class="nav-link" href="https://www.instagram.com/2025ccucsiecamp/" class="instagram-linkNAV" target="_blank">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" class="instagram-iconNAV">
+              </a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="containertext-center titleSCHE">
+        <h1 class="section-title text-typing mb-5" style="color: white; font-weight: bold;">課程內容介紹</h1>
+    </div>
+    <div class="container mt-5">
+        <div class="vscode-background">
+            <div class="code-editor-card">
+                <div class="editor-header">
+                    <div class="editor-buttons">
+                        <span class="editor-button red"></span>
+                        <span class="editor-button yellow"></span>
+                        <span class="editor-button green"></span>
+                    </div>
+                    <span class="editor-title">example.c</span>
+                </div>
+                <div class="editor-content position-relative" style="min-height: 200px;">
+                    <div class="line-numbers">
+                        <span>1</span>
+                        <span>2</span>
+                        <span>3</span>
+                        <span>4</span>
+                        <span>5</span>
+                        <span>6</span>
+                        <span>7</span>
+                        <span>8</span>
+                        <span>9</span>
+                    </div>
+                    <div class="code-content">
+                        <p class="text-typing-delayed code-line tt" style="color: #b0b0b0;">#include <span class="tt" style="color: #ce9178;">&lt;stdio.h&gt;</span></p>
+                        <p class="text-typing-delayed code-line tt" style="color: #569cd6;">int <span class="tt" style="color: #DCDCAA;">main</span><span class="tt" style="color: #f2ee05;">() {</p>
+                        <p class="text-typing-delayed code-line tt" style="color: #DCDCAA;">&nbsp;&nbsp;&nbsp;&nbsp;printf(<span class="tt" style="color: #ce9178;">你想知道這要怎麼寫出來嗎?"</span>);</p>
+                        <p class="text-typing-delayed code-line tt" style="color: #DCDCAA;">&nbsp;&nbsp;&nbsp;&nbsp;printf(<span class="tt" style="color: #ce9178;">"哇哈哈真的很知道對不對?"</span>);</p>
+                        <p class="text-typing-delayed code-line tt" style="color: #DCDCAA;">&nbsp;&nbsp;&nbsp;&nbsp;printf(<span class="tt" style="color: #ce9178;">"期待我會在這裡教你嗎?"</span>);</p>
+                        <p class="text-typing-delayed code-line tt" style="color: #DCDCAA;">&nbsp;&nbsp;&nbsp;&nbsp;printf(<span class="tt" style="color: #ce9178;">"哇哈哈哈哈哈哈哈哈!"</span>);</p>
+                        <p class="text-typing-delayed code-line tt" style="color: #D8A0DF;">&nbsp;&nbsp;&nbsp;&nbsp;return <span class="tt" style="color: #B5CEA8;">0</span>;</p>
+                        <p class="text-typing-delayed code-line tt" style="color: #f2ee05;">}</p>
+                        <div class="NEWtext-center position-absolute" style="top: 50%; left: 50%;">
+                            <p class="text-typing-delayedd huge-text" style="color: #ffffff;">來參加【黑神話:悟Code】就知道了!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 課程特色區塊 -->
+        <div class="features-section mt-5 pt-5">
+            <h2 class="section-title text-center mb-5" style="color: white; font-weight: bold;">課程特色</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="feature-card modern-card animate-hover">
+                        <i class="fas fa-code feature-icon"></i>
+                        <h3 style="color: rgb(19, 19, 19); font-weight: 1000;">程式設計</h3>
+                        <p style="color: rgb(113, 111, 111); font-weight: bold;">強調動手實作，專案式學習</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="feature-card modern-card animate-hover">
+                        <i class="fas fa-laptop feature-icon"></i>
+                        <h3 style="color: rgb(19, 19, 19); font-weight: 1000;">網頁開發</h3>
+                        <p style="color: rgb(113, 111, 111); font-weight: bold;">提供創意表達、展現自我的平台</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="feature-card modern-card animate-hover">
+                        <i class="fas fa-lock feature-icon"></i>
+                        <h3 style="color: rgb(19, 19, 19); font-weight: 1000;">密碼學</h3>
+                        <p style="color: rgb(113, 111, 111); font-weight: bold;">深入理解安全技術，透析世界本質</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="section-title text-center mb-5 mt-5" style="color: white; font-weight: bold;">合作廠商課程</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="partner-course-card" style="background: linear-gradient(135deg, #ff6b6b, #ff8e8e); padding: 2rem; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); height: 100%;">
+                        <div class="text-center mb-4">
+                            <img src="imgs/msi.png" alt="MSI" class="img-fluid" style="max-width: 150px;">
+                        </div>
+                        <h4 style="color: white; font-weight: 700; margin-bottom: 1rem;">MSI 微星科技</h4>
+                        <p style="color: white; margin-bottom: 0.5rem;">• 全球知名電競品牌，專注於電競筆電、主機板、顯示卡等產品研發</p>
+                        <p style="color: white; margin-bottom: 0.5rem;">• 課程內容：電腦硬體介紹與組裝實務</p>
+                        <p style="color: white; margin-bottom: 0.5rem;">• 專業講師將帶領學員認識各項硬體元件</p>
+                        <p style="color: white;">• 實際動手組裝電腦，體驗DIY樂趣</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="partner-course-card" style="background: linear-gradient(135deg, #4ecdc4, #45b7d1); padding: 2rem; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); height: 100%;">
+                        <div class="text-center mb-4">
+                            <img src="imgs/amd.png" alt="AMD" class="img-fluid" style="max-width: 150px;">
+                        </div>
+                        <h4 style="color: white; font-weight: 700; margin-bottom: 1rem;">AMD 超微半導體</h4>
+                        <p style="color: white; margin-bottom: 0.5rem;">• 全球領先的半導體公司，專注於CPU、GPU等核心運算技術研發</p>
+                        <p style="color: white; margin-bottom: 0.5rem;">• 課程內容：處理器與顯示卡技術解析</p>
+                        <p style="color: white; margin-bottom: 0.5rem;">• 深入了解電腦核心運算單元</p>
+                        <p style="color: white;">• 學習如何選擇適合的處理器與顯示卡</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="partner-course-card" style="background: linear-gradient(135deg, #96ceb4, #88c9a1); padding: 2rem; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); height: 100%;">
+                        <div class="text-center mb-4">
+                            <img src="imgs/kingston.png" alt="KINGSTON" class="img-fluid" style="max-width: 150px;">
+                        </div>
+                        <h4 style="color: white; font-weight: 700; margin-bottom: 1rem;">KINGSTON 金士頓科技</h4>
+                        <p style="color: white; margin-bottom: 0.5rem;">• 全球記憶體領導品牌，提供記憶體、固態硬碟等儲存解決方案</p>
+                        <p style="color: white; margin-bottom: 0.5rem;">• 課程內容：記憶體與儲存裝置介紹</p>
+                        <p style="color: white; margin-bottom: 0.5rem;">• 認識不同類型的記憶體與儲存裝置</p>
+                        <p style="color: white;">• 學習如何提升電腦效能與儲存空間</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 新增課程內容介紹區塊 -->
+        <div class="course-introduction">
+            <h2 class="detail-course text-center mb-5" style="text-shadow: 0.2px 0.2px 0 rgb(104, 229, 227), -2px -2px 0 rgb(98, 48, 48), 2px -2px 0 rgb(104, 229, 88), -2px 2px 0 rgb(231, 71, 231);">詳細課程內容</h2>
+            <div class="course-list">
+                <div class="course-item">
+                    <h3 style="font-size: 36px;">你真的有懂嗎：大學的－<strong>【程式設計】</strong></h3>
+                    <p>這門課程將幫助學生掌握C語言的基本概念，並透過實作來增強理解，讓學生能夠在實際情境中應用所學知識，
+                        並為未來的學習打下堅實的基礎，培養解決問題的能力。即便是0基礎的學員，也不用怕！
+                        任何人都能在這5天4夜的營隊中學到許多實作技巧與知識！</p>
+                </div>
+                <div class="course-item">
+                    <h3 style="font-size: 36px;">你真的有會嗎：前端的－<strong>【網頁開發】</strong></h3>
+                    <p>在這個數位時代，網頁開發已成為每個人都應該掌握的技能。
+                        透過學習HTML和CSS，學生將能夠創建互動式網頁，並理解如何設計用戶友好的介面。
+                        這門課程不僅教授技術，還鼓勵學生發揮創意，打造獨特的網頁作品。</p>
+                </div>
+                <div class="course-item">
+                    <h3 style="font-size: 36px;">你真的有鎖嗎：天機的－<strong>【密碼學】</strong></h3>
+                    <p>在數位安全日益重要的今天，密碼學成為保護資訊的關鍵技術。
+                        這門課程將深入探討加密技術的基本原理，並介紹如何應用這些技術來保護數據安全。
+                        學生將學習到如何設計安全的系統，並理解密碼學在現代科技中的重要性。</p>
+                </div>
+                <div class="course-item">
+                    <h3 style="font-size: 36px;">你真的假的啦！大廠的－<strong>【合作課程】</strong></h3>
+                    <p>這門課程是與國內外知名企業合作開設的，旨在讓學生接觸到最新的行業趨勢和技術。
+                        透過實際的專案經驗，學生將能夠學習到如何在真實的工作環境中應用所學知識，
+                        並與業界專家進行交流，為未來的職業生涯打下堅實的基礎。</p>
+                </div>
+                <div class="course-item">
+                    <h3 style="font-size: 36px;">你真的太強了！強大的－<strong>【特邀教授課程】</strong></h3>
+                    <p>這門課程由學界頂尖的專家教授，涵蓋最新的技術和趨勢。學生將有機會學習到前沿的知識，
+                        並能從專業教授口中與手中，解答心中對電腦的所有疑問，這是不可錯過的茅塞頓開的機會！
+                        學到專業知識的同時，教授或許也會分享許多令人聞之一驚的教授秘辛（？</p>
+                </div>
+                <div class="course-item">
+                    <h3 style="font-size: 36px;">你真的要報喔！深思的－<strong>【電腦基礎概論】</strong></h3>
+                    <p>這門課程將帶領學生了解電腦科學的基本概念，包括計算機的運作原理、數據結構和算法等。
+                        透過理論與實作的結合，學生將能夠建立扎實的基礎，為進一步的學習打下良好的基礎，
+                        並培養解決問題的能力。</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer text-center">
+        <div class="container">
+            <div class="social-icons d-flex justify-content-center">
+                <a href="https://www.facebook.com/SUMMER.CCUCSIECamp" class="facebook-link" target="_blank">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook" class="facebook-icon">
+                </a>
+                <a href="https://www.instagram.com/2025ccucsiecamp/" class="instagram-link" target="_blank" style="margin-left: 15px;">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" class="instagram-icon">
+                </a>
+            </div>
+        </div>
+        <p class="nameFooter">&copy; 2025 中正資工營-黑神話:悟Code</p>
+        <br>
+    </footer>
+
+    <script>
+        $(document).ready(function() {
+            $('.text-typing-delayed').css('opacity', 0);
+            $('.text-typing-delayed').each(function(index) {
+                var element = $(this);
+                setTimeout(function() {
+                    element.addClass('visible');
+                }, index * 1000);
+            });
+            setTimeout(function () {
+                $('.text-typing-delayedd.huge-text').addClass('visible');
+            }, 12000);
+            setTimeout(function () {
+                $('.line-numbers').addClass('hidden');
+            }, 12000);
+            $('.course-item').on('mousemove', function(e) {
+                const offset = $(this).offset();
+                const x = e.pageX - offset.left;
+                const y = e.pageY - offset.top;
+                $(this).css({
+                    'background-position': `${x}px ${y}px`
+                });
+            });
+        });
+    </script>
+</body>
+</html>

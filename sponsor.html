@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17049495243">
+    </script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'AW-17049495243');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+    <title>贊助店家與廠商 - 黑神話:悟Code</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+    <style>
+        .sponsor-section {
+            padding: 50px 0;
+            background: linear-gradient(135deg, #1a1a1a, #2a2a2a);
+            color: white;
+        }
+        .sponsor-card {
+            background: linear-gradient(135deg, #ff6b6b, #ff8e8e);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            height: 100%;
+            transition: transform 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+        .sponsor-card:hover {
+            transform: translateY(-5px);
+        }
+        .logo-container {
+            height: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1rem;
+        }
+        .sponsor-logo {
+            max-height: 100%;
+            max-width: 100%;
+            object-fit: contain;
+        }
+        .sponsor-title {
+            color: white;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        .sponsor-description {
+            color: white;
+            margin-bottom: 0.5rem;
+        }
+        .collapse-btn {
+            background: none;
+            border: none;
+            color: white;
+            cursor: pointer;
+            padding: 0;
+            font-size: 1rem;
+            text-align: left;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .collapse-btn:after {
+            content: '\f107';
+            font-family: 'Font Awesome 5 Free';
+            font-weight: 900;
+            transition: transform 0.3s ease;
+        }
+        .collapse-btn[aria-expanded="true"]:after {
+            transform: rotate(180deg);
+        }
+        .collapse-content {
+            margin-top: 1rem;
+        }
+        /* 修改响应式布局样式 */
+        @media (max-width: 768px) {
+            .row {
+                display: flex;
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+            .col-md-4 {
+                flex: 0 0 50%;
+                max-width: 50%;
+                padding: 0 10px;
+            }
+            .sponsor-card {
+                padding: 1.5rem;
+            }
+            .logo-container {
+                height: 100px;
+            }
+            .sponsor-title {
+                font-size: 1rem;
+                margin-bottom: 0.5rem;
+            }
+            .sponsor-description {
+                font-size: 0.9rem;
+                margin-bottom: 0.3rem;
+            }
+            .collapse-btn {
+                font-size: 0.9rem;
+            }
+            .collapse-content {
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container containerNAV">
+        <a class="navbar-brand invisibleTITLE" href="index.html" style="color: black;">黑神話:悟Code</a>
+        <a class="titlePNG" href="index.html"><img src='imgs\wordTitle.png' alt="黑神話:悟Code"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="news.html">最新消息</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">關於營隊</a></li>
+              <li class="nav-item"><a class="nav-link" href="schedule.html">課程內容</a></li>
+              <li class="nav-item"><a class="nav-link" href="signup.html">報名資訊</a></li>
+              <li class="nav-item"><a class="nav-link" href="search.html">錄取查詢</a></li>
+              <li class="nav-item"><a class="nav-link" href="sponsor.html">贊助店家</a></li>
+              <li class="nav-item"><a class="nav-link" href="https://www.facebook.com/SUMMER.CCUCSIECamp" class="facebook-linkNAV" target="_blank">
+                  <img src="https://i.pinimg.com/736x/7c/2c/f7/7c2cf7fffef6911e76be29bae2c8fb1f.jpg" alt="Facebook" class="facebook-iconNAV"></a></li>
+              <li class="nav-item"><a class="nav-link" href="https://www.instagram.com/2025ccucsiecamp/" class="instagram-linkNAV" target="_blank">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" class="instagram-iconNAV">
+              </a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="sponsor-section">
+        <div class="container">
+            <h2 class="text-center mb-5 mt-5" style="color: white; font-weight: bold;">贊助廠商</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="sponsor-card" style="background: rgba(255, 79, 79, 0.7);">
+                        <div class="logo-container">
+                            <img src="imgs/weiwenLogo.jpg" alt="偉文" class="sponsor-logo">
+                        </div>
+                        <h4 class="sponsor-title"><strong>中正偉文補習班</strong></h4>
+                        <button class="collapse-btn" type="button" data-bs-toggle="collapse" data-bs-target="#yinDesc" aria-expanded="false" aria-controls="yinDesc">
+                            查看詳細介紹
+                        </button>
+                        <div class="collapse collapse-content" id="yinDesc">
+                            <p class="sponsor-description"><strong>【研究所推甄+考試】</strong></p>
+                            <p class="sponsor-description">• 讀書是投資自己，補習更是投資自己，為了讓自己的人生更有前途</p>
+                            <p class="sponsor-description">• 研究所推甄或考試：有心上國立頂尖名校的同學，請提早準備，讓偉文名師群親自指導，順利考取（或推甄上）國立頂尖名校碩士班</p>
+                            
+                            <p class="sponsor-description"><strong>【中正偉文超強服務系統】</strong></p>
+                            <p class="sponsor-description">• 補雲端課程贈送面授課程</p>
+                            <p class="sponsor-description">• 雲端可無限次數吃到飽</p>
+                            <p class="sponsor-description">• Line上隨時回答問題</p>
+                            <p class="sponsor-description">• 網上助教系統方便解題（獨家）</p>
+                            <p class="sponsor-description">• 十五回合全真模擬考（獨家）</p>
+                            <p class="sponsor-description">• 免費專家書審口試輔導（獨家）</p>
+                            
+                            <p class="sponsor-description"><strong>【優惠方案】</strong></p>
+                            <p class="sponsor-description">• 繳一次費用，補習至大四下2/28，愈早補習愈便宜</p>
+                            <p class="sponsor-description">• 期末團報享團報優惠價</p>
+                            <p class="sponsor-description">• 試聽送車馬費<strong>現金300元</strong></p>
+                            
+                            <p class="sponsor-description"><strong>【服務理念】</strong></p>
+                            <p class="sponsor-description">• 專業誠信 • 榜單超強 • 服務至上 • 值得信賴</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="sponsor-card" style="background: rgba(46, 184, 176, 0.7);">
+                        <div class="logo-container">
+                            <img src="imgs/damen.jpg" alt="大門科技顧問有限公司" class="sponsor-logo">
+                        </div>
+                        <h4 class="sponsor-title"><strong>大門科技顧問有限公司</strong></h4>
+                        <button class="collapse-btn" type="button" data-bs-toggle="collapse" data-bs-target="#damenDesc" aria-expanded="false" aria-controls="damenDesc">
+                            查看詳細介紹
+                        </button>
+                        <div class="collapse collapse-content" id="damenDesc">
+                            <p class="sponsor-description">🚀 打開Web3大門，鏈接無限可能 🚀</p>
+                            <p class="sponsor-description">我們專注於區塊鏈技術開發、加密貨幣應用，結合全球知名交易所，提供一站式技術研發與人力資源解決方案</p>
+                            
+                            <p class="sponsor-description"><strong>大門團隊提供專業服務，包括：</strong></p>
+                            <p class="sponsor-description">✅ 客服管理及諮詢服務</p>
+                            <p class="sponsor-description">✅ 軟體產品開發及技術整合服務</p>
+                            <p class="sponsor-description">✅ 平台開發、系統的建置與維護</p>
+                            <p class="sponsor-description">✅ 人力資源招聘、網羅</p>
+                            <p class="sponsor-description">✅ 區塊鏈應用整合規劃服務</p>
+                            
+                            <p class="sponsor-description">我們不只關注技術，更重視企業社會責任，積極投身公益，與合作夥伴一同打造更美好的未來</p>
+                            <p class="sponsor-description">選擇大門，讓您的區塊鏈願景從「概念」變「實現」！</p>
+                            
+                            <p class="sponsor-description"><strong>除此之外，別錯過Gate學院：</strong></p>
+                            <p class="sponsor-description">一個專業的區塊鏈知識學習平台，為用戶提供從入門到進階的全方位知識。不論是比特幣、以太坊、DeFi、NFT、Web3 還是元宇宙，這裡都有豐富的資源：專業課程、深入文章與最新研究，助您在加密領域持續精進</p>
+                            
+                            <p class="sponsor-description">同時也打造一個知識分享line社群，現在就加入我們一起攻略區塊鏈世界吧！</p>
+                            <p class="sponsor-description">大門 Web3.0 探索站：</p>
+                            <p class="sponsor-description"><a href="https://line.me/ti/g2/vFLKneT6B4_WLzjFwrt8WkES4EhF5OiWtax-_w?utm_source=invitation&utm_medium=link_copy&utm_campaign=default" target="_blank" style="color: white; text-decoration: underline;">加入我們的Line社群</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="sponsor-section">
+        <div class="container">
+            <h2 class="text-center mb-5" style="color: white; font-weight: bold;">合作廠商</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="sponsor-card" style="background: rgba(255, 107, 107, 0.7);">
+                        <div class="logo-container">
+                            <img src="imgs/msi.png" alt="MSI" class="sponsor-logo">
+                        </div>
+                        <h4 class="sponsor-title">MSI 微星科技</h4>
+                        <p class="sponsor-description">• 全球知名電競品牌，專注於電競筆電、主機板、顯示卡等產品研發</p>
+                        <p class="sponsor-description">• 提供專業的硬體設備與技術支援</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="sponsor-card" style="background: rgba(78, 205, 196, 0.7);">
+                        <div class="logo-container">
+                            <img src="imgs/amd.png" alt="AMD" class="sponsor-logo">
+                        </div>
+                        <h4 class="sponsor-title">AMD 超微半導體</h4>
+                        <p class="sponsor-description">• 全球領先的半導體公司，專注於CPU、GPU等核心運算技術研發</p>
+                        <p class="sponsor-description">• 提供最新的處理器技術與支援</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="sponsor-card" style="background: rgba(150, 206, 180, 0.7);">
+                        <div class="logo-container">
+                            <img src="imgs/kingston.png" alt="KINGSTON" class="sponsor-logo">
+                        </div>
+                        <h4 class="sponsor-title">KINGSTON 金士頓科技</h4>
+                        <p class="sponsor-description">• 全球記憶體領導品牌，提供記憶體、固態硬碟等儲存解決方案</p>
+                        <p class="sponsor-description">• 提供優質的儲存設備與技術支援</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="text-center mb-5 mt-5" style="color: white; font-weight: bold;">贊助店家</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="sponsor-card" style="background: rgba(255, 79, 79, 0.7);">
+                        <div class="logo-container">
+                            <img src="imgs/a-bao.jpg" alt="阿寶早午餐" class="sponsor-logo">
+                        </div>
+                        <h4 class="sponsor-title"><strong>阿寶早午餐-裕農店</strong></h4>
+                        <button class="collapse-btn" type="button" data-bs-toggle="collapse" data-bs-target="#abaoDesc" aria-expanded="false" aria-controls="abaoDesc">
+                            查看詳細介紹
+                        </button>
+                        <div class="collapse collapse-content" id="abaoDesc">
+                            <p class="sponsor-description">• A-bao 阿寶裕農店是一家位於國立中正大學附近的早午餐店，
+                                店內寬敞明亮，且不時於電視中播放各類球賽，吸引許多熱愛球類競技的學生在用餐時段前往用餐。
+                                阿寶不僅提供平價、豐富多元化的菜單、迅速的服務，同時也提供寬敞的座位區，
+                                供學生們於用餐完畢後休息聊天，提供的美食包括但不僅限於招牌的
+                                烤肉炒麵、特酥蛋餅、板燒漢堡，更提供選擇困難的同學【A-bao精選餐點組合】，
+                                幫助你更快探索A-bao的各式美食，為下次回訪做準備!</p>
+                            <p class="sponsor-description">👉 <a href="https://maps.app.goo.gl/1Pdm14kuQR1Jr7zMA" target="_blank" style="color: white; text-decoration: underline;">查看店家位置</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="sponsor-card" style="background: rgba(46, 184, 176, 0.7);">
+                        <div class="logo-container">
+                            <img src="imgs/nongsian.jpg" alt="農閒時刻的粥" class="sponsor-logo">
+                        </div>
+                        <h4 class="sponsor-title"><strong>農閒時刻的粥</strong></h4>
+                        <button class="collapse-btn" type="button" data-bs-toggle="collapse" data-bs-target="#nongsianDesc" aria-expanded="false" aria-controls="nongsianDesc">
+                            查看詳細介紹
+                        </button>
+                        <div class="collapse collapse-content" id="nongsianDesc">
+                            <p class="sponsor-description">• 農閒時刻的粥是一家位於國立中正大學附近的粥與鍋燒麵店，
+                                提供多元化的菜單，從素食到葷食，從粥到鍋燒麵，應有盡有。
+                                而農閒最招牌的皮蛋瘦肉粥與麻辣鍋燒麵更是學生族群的最愛!
+                                一碗90元有找的粥，一碗思不盡的回憶，這就是農閒的魅力。</p>
+                            <p class="sponsor-description">👉 <a href="https://maps.app.goo.gl/jgN5izNLopkCpv3s5" target="_blank" style="color: white; text-decoration: underline;">查看店家位置</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="sponsor-card" style="background: rgba(122, 184, 154, 0.7);">
+                        <div class="logo-container">
+                            <img src="imgs/keke.png" alt="ㄎㄎ韓食" class="sponsor-logo">
+                        </div>
+                        <h4 class="sponsor-title"><strong>ㄎㄎ韓食</strong></h4>
+                        <button class="collapse-btn" type="button" data-bs-toggle="collapse" data-bs-target="#kekeDesc" aria-expanded="false" aria-controls="kekeDesc">
+                            查看詳細介紹
+                        </button>
+                        <div class="collapse collapse-content" id="kekeDesc">
+                            <p class="sponsor-description">• ㄎㄎ韓食是一家位於嘉義民雄中正大學附近的韓式料理店，
+                                不僅提供CP值高得誇張的海鮮煎餅、部隊鍋、石鍋拌飯等美味韓式料理，店內更有流行K-POP音樂
+                                結合沉浸式投影機的播放，讓學生們在享受美食的同時，也能感受到韓國的流行文化!
+                                你我都該注意的是，他們提供無限量的韓式小吃、白飯、飲料、湯品吃到飽，總是大食量朋友的好選擇!</p>
+                            <p class="sponsor-description">👉 <a href="https://maps.app.goo.gl/24WdAJYqhotQhPkJ6" target="_blank" style="color: white; text-decoration: underline;">查看店家位置</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="sponsor-card" style="background: rgba(255, 79, 79, 0.7);">
+                        <div class="logo-container">
+                            <img src="imgs/donbao.png" alt="丼飽處x味自慢" class="sponsor-logo">
+                        </div>
+                        <h4 class="sponsor-title"><strong>丼飽處x味自慢</strong></h4>
+                        <button class="collapse-btn" type="button" data-bs-toggle="collapse" data-bs-target="#donbaoDesc" aria-expanded="false" aria-controls="donbaoDesc">
+                            查看詳細介紹
+                        </button>
+                        <div class="collapse collapse-content" id="donbaoDesc">
+                            <p class="sponsor-description">• 丼飽處x味自慢是一家位於國立中正大學附近的日式料理店，
+                                提供百搭式的菜單，從日式咖哩到日式蓋飯、親民而飽腹感十足至瞠目結舌海陸頂級的丼飯，
+                                只有你想不到，沒有他們做不到! 最後，令許多人吃一口而思念多日的可樂餅，更是讓
+                                許多學生甘願排隊等待的頂級卻又平民的美味!</p>
+                            <p class="sponsor-description">👉 <a href="https://maps.app.goo.gl/9DTaUNXdKfBeFKAx8" target="_blank" style="color: white; text-decoration: underline;">查看店家位置</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="sponsor-card" style="background: rgba(255, 79, 79, 0.7);">
+                        <div class="logo-container">
+                            <img src="imgs/kymco.png" alt="光陽機車-立大車業" class="sponsor-logo">
+                        </div>
+                        <h4 class="sponsor-title"><strong>光陽機車-立大車業</strong></h4>
+                        <button class="collapse-btn" type="button" data-bs-toggle="collapse" data-bs-target="#yinDesc" aria-expanded="false" aria-controls="yinDesc">
+                            查看詳細介紹
+                        </button>
+                        <div class="collapse collapse-content" id="yinDesc">
+                            <p class="sponsor-description">• 「光陽機車-立大車業」就在校園附近，提供專業維修、保養、機車買賣，一站式服務最安心！
+                                學生享專屬優惠，技師經驗豐富、服務親切，快速又可靠。
+                                無論是日常保養還是突發狀況，立大車業都能搞定！
+                                讓你的愛車隨時保持最佳狀態，安全騎乘零煩惱！
+                                現在就來體驗在地最強機車行吧！</p>
+                            <p class="sponsor-description">👉 <a href="https://maps.app.goo.gl/exXjax1euxB7mrsj6" target="_blank" style="color: white; text-decoration: underline;">查看店家位置</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="sponsor-card" style="background: rgba(46, 184, 176, 0.7);">
+                        <div class="logo-container">
+                            <img src="imgs/wenjia.jpg" alt="溫家冷滷味" class="sponsor-logo">
+                        </div>
+                        <h4 class="sponsor-title"><strong>溫家冷滷味</strong></h4>
+                        <button class="collapse-btn" type="button" data-bs-toggle="collapse" data-bs-target="#wenjiaDesc" aria-expanded="false" aria-controls="wenjiaDesc">
+                            查看詳細介紹
+                        </button>
+                        <div class="collapse collapse-content" id="wenjiaDesc">
+                            <p class="sponsor-description">• 溫家冷滷味提供少見的冷滷與加熱選擇，
+                            熱滷味香辣帶勁、王子麵與高麗菜拌得入味又新鮮。
+                            特別推薦雞胸肉，鮮嫩好吃，健身族也愛！
+                            無論冷吃熱吃都好吃，是會想再訪的美味選擇！</p>
+                            <p class="sponsor-description">👉 <a href="https://maps.app.goo.gl/your-location-link" target="_blank" style="color: white; text-decoration: underline;">查看店家位置</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="sponsor-card" style="background: rgba(255, 79, 79, 0.7);">
+                        <div class="logo-container">
+                            <img src="imgs/honglo.jpg" alt="紅樓極麵" class="sponsor-logo">
+                        </div>
+                        <h4 class="sponsor-title"><strong>紅樓極麵</strong></h4>
+                        <button class="collapse-btn" type="button" data-bs-toggle="collapse" data-bs-target="#honglouDesc" aria-expanded="false" aria-controls="honglouDesc">
+                            查看詳細介紹
+                        </button>
+                        <div class="collapse collapse-content" id="honglouDesc">
+                            <p class="sponsor-description">• 紅樓極麵是中正大學對面的人氣平價美食，深受學生與在地人喜愛。
+                                餐點份量足、價格實在，麵食香Q入味，小菜豐富多元，
+                                內用還有免費飲料，CP值超高，是吃飽又滿足的好選擇！</p>
+                            <p class="sponsor-description">👉 <a href="https://maps.app.goo.gl/QnLWCSvL6NpJ11pr6" target="_blank" style="color: white; text-decoration: underline;">查看店家位置</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="sponsor-card" style="background: rgba(46, 184, 176, 0.7);">
+                        <div class="logo-container">
+                            <img src="imgs/atomgeg.jpg" alt="阿湯哥" class="sponsor-logo">
+                        </div>
+                        <h4 class="sponsor-title"><strong>阿湯哥</strong></h4>
+                        <button class="collapse-btn" type="button" data-bs-toggle="collapse" data-bs-target="#atongDesc" aria-expanded="false" aria-controls="atongDesc">
+                            查看詳細介紹
+                        </button>
+                        <div class="collapse collapse-content" id="atongDesc">
+                            <p class="sponsor-description">• 校園旁的銅板美食，湯包熱騰騰、多汁香濃，麻辣口味特別推薦，
+                                10顆只要60元超划算！出餐快速，附醬料包方便實用，
+                                營業到凌晨還能滿足宵夜胃，學生族最愛的飽足救星，
+                                媲美鼎泰豐的好滋味！</p>
+                            <p class="sponsor-description">👉 <a href="https://maps.app.goo.gl/uVogDbyormCJ6u7d8" target="_blank" style="color: white; text-decoration: underline;">查看店家位置</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="sponsor-card" style="background: rgba(255, 79, 79, 0.7);">
+                        <div class="logo-container">
+                            <img src="imgs/badouyao.jpg" alt="巴豆夭" class="sponsor-logo">
+                        </div>
+                        <h4 class="sponsor-title"><strong>巴豆夭</strong></h4>
+                        <button class="collapse-btn" type="button" data-bs-toggle="collapse" data-bs-target="#badouyaoDesc" aria-expanded="false" aria-controls="badouyaoDesc">
+                            查看詳細介紹
+                        </button>
+                        <div class="collapse collapse-content" id="badouyaoDesc">
+                            <p class="sponsor-description">• 巴豆夭小火鍋是中正大學校友創立的平價火鍋店，提供多樣自助吧如飲料、冰品、爆米花等，
+                                鳥梅汁特別驚艷。用餐環境整潔舒適，老闆用心經營、深受學生喜愛。
+                                在地經營七年，是來中正不可錯過的高CP值美食！</p>
+                            <p class="sponsor-description">👉 <a href="https://maps.app.goo.gl/KSf9fTMEcLykjDHw5" target="_blank" style="color: white; text-decoration: underline;">查看店家位置</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer text-center">
+        <div class="container">
+            <div class="social-icons d-flex justify-content-center">
+                <a href="https://www.facebook.com/SUMMER.CCUCSIECamp" class="facebook-link" target="_blank">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook" class="facebook-icon">
+                </a>
+                <a href="https://www.instagram.com/2025ccucsiecamp/" class="instagram-link" target="_blank" style="margin-left: 15px;">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" class="instagram-icon">
+                </a>
+            </div>
+        </div>
+        <p class="nameFooter">&copy; 2025 中正資工營-黑神話:悟Code</p>
+        <br>
+    </footer>
+</body>
+</html>

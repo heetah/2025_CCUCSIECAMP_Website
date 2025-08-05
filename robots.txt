@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# 允許所有搜索引擎訪問sitemap
+Sitemap: https://your-website-url.com/sitemap.xml 

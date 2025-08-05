@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17049495243">
+    </script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'AW-17049495243');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="2025中正資工營報名查詢系統 - 查詢您的「黑神話:悟Code」報名狀態，確認是否已成功報名，查看報名類型及詳細資訊。">
+    <meta name="author" content="中正資工營">
+    <meta name="keywords" content="資工, 資工營, 2025暑假資工營, 中正資工, 高中營隊, 學習歷程, 報名查詢, 營隊報名, 錄取查詢, 中正大學營隊">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://your-website-url.com/search.html">
+    <meta property="og:title" content="報名查詢系統 - 2025 中正資工營 黑神話:悟Code">
+    <meta property="og:description" content="立即查詢您的2025中正資工營「黑神話:悟Code」報名狀態，確認是否成功報名，並查看相關資訊。">
+    <meta property="og:image" content="https://your-website-url.com/imgs/wordTitle.png">
+    
+    <title>報名查詢系統 - 2025 中正資工營 黑神話:悟Code</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const navbarToggler = document.querySelector('.navbar-toggler');
+        const titlePNG = document.querySelector('.titlePNG');
+        const navbarCollapse = document.querySelector('.navbar-collapse');
+
+        navbarCollapse.addEventListener('show.bs.collapse', function () {
+            titlePNG.classList.add('hidden');
+        });
+
+        navbarCollapse.addEventListener('hide.bs.collapse', function () {
+            titlePNG.classList.remove('hidden');
+        });
+    });
+    </script>
+    <style>
+        .quoteTITLE {
+            font-weight: bold;
+            position: relative;
+            color: #ffc107;
+            text-shadow: 2 2 5px rgba(150, 150, 150, 0.5);
+        }
+        
+        .search-section {
+            padding: 60px 0;
+            background-color: rgba(0, 0, 0, 0.05);
+        }
+        
+        .search-container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.15);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .search-title {
+            color: #ffc107;
+            text-align: center;
+            margin-bottom: 30px;
+            font-weight: 700;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+        
+        input[type="text"] {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        
+        .search-btn {
+            background-color: #ffc107;
+            color: black;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            width: 100%;
+            transition: background-color 0.3s;
+        }
+        
+        .search-btn:hover {
+            background-color: #e0a800;
+        }
+        
+        .result {
+            margin-top: 30px;
+            padding: 20px;
+            border-radius: 5px;
+            display: none;
+        }
+        
+        .success {
+            background-color: rgba(255, 193, 7, 0.1);
+            color: #856404;
+            border: 1px solid rgba(255, 193, 7, 0.3);
+        }
+        
+        .failure {
+            background-color: rgba(0, 0, 0, 0.1);
+            color: #333;
+            border: 1px solid rgba(0, 0, 0, 0.2);
+        }
+        
+        .loading {
+            text-align: center;
+            display: none;
+            color: #ffc107;
+            font-weight: bold;
+        }
+        
+        .hero-mini {
+            background-color: rgba(0, 0, 0, 0.8);
+            padding: 30px 0;
+            color: white;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container containerNAV">
+            <a class="navbar-brand invisibleTITLE" href="index.html" style="color: black;">黑神話:悟Code</a>
+            <a class="titlePNG" href="index.html"><img src='imgs/wordTitle.png' alt="黑神話:悟Code"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="news.html">最新消息</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">關於營隊</a></li>
+                    <li class="nav-item"><a class="nav-link" href="schedule.html">課程內容</a></li>
+                    <li class="nav-item"><a class="nav-link" href="signup.html">報名資訊</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="search.html">錄取查詢</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sponsor.html">贊助店家</a></li>
+                    <li class="nav-item"><a class="nav-link" href="https://www.facebook.com/SUMMER.CCUCSIECamp" class="facebook-linkNAV" target="_blank">
+                        <img src="https://i.pinimg.com/736x/7c/2c/f7/7c2cf7fffef6911e76be29bae2c8fb1f.jpg" alt="Facebook" class="facebook-iconNAV"></a></li>
+                    <li class="nav-item"><a class="nav-link" href="https://www.instagram.com/2025ccucsiecamp/" class="instagram-linkNAV" target="_blank">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" class="instagram-iconNAV">
+                    </a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+  
+    <div class="hero-mini">
+        <div class="container">
+            <h1>報名查詢系統</h1>
+        </div>
+    </div>
+  
+    <section class="search-section">
+        <div class="container">
+            <div class="search-container">
+                <h2 class="search-title">查詢報名狀態</h2>
+                <div class="form-group">
+                    <label for="name">請輸入姓名：</label>
+                    <input type="text" id="name" placeholder="請輸入您的姓名">
+                </div>
+                <button id="search-btn" class="search-btn">查詢</button>
+                
+                <div id="loading" class="loading mt-4">
+                    查詢中，請稍候...
+                </div>
+                
+                <div id="result" class="result">
+                    <p id="result-text"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+  
+    <section class="py-4 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8 mx-auto">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body">
+                            <h3 class="mb-3">關於2025中正資工營報名查詢</h3>
+                            <p>中正資工營「黑神話:悟Code」的報名查詢系統提供便捷的查詢服務，讓您輕鬆確認報名狀態。本系統完全保護您的隱私，僅顯示您本人的報名資訊。</p>
+                            
+                            <h4 class="mt-4">如何使用報名查詢系統</h4>
+                            <ol>
+                                <li>在上方搜尋框中輸入您的<strong>姓名</strong></li>
+                                <li>點擊「查詢」按鈕</li>
+                                <li>系統將顯示您的報名狀態、就讀高中及報名類型</li>
+                            </ol>
+                            
+                            <h4 class="mt-4">報名相關問題</h4>
+                            <p>如有任何報名相關問題，歡迎透過以下方式聯絡我們：</p>
+                            <ul>
+                                <li>Facebook：<a href="https://www.facebook.com/SUMMER.CCUCSIECamp" target="_blank">2025 中正資工營</a></li>
+                                <li>Email：<a href="mailto:camp@csie.io">camp@csie.io</a></li>
+                                <li>Instagram：<a href="https://www.instagram.com/2025ccucsiecamp/" target="_blank">2025 中正資工營</a></li>
+                            </ul>
+                            
+                            <p class="mt-4">2025年中正資工營「黑神話:悟Code」將於7月7日至7月11日在國立中正大學舉行，歡迎全國高中職學生踴躍報名參加！</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+  
+    <footer class="footer text-center">
+        <div class="container">
+            <div class="social-icons d-flex justify-content-center">
+                <a href="https://www.facebook.com/SUMMER.CCUCSIECamp" class="facebook-link" target="_blank">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook" class="facebook-icon">
+                </a>
+                <a href="https://www.instagram.com/2025ccucsiecamp/" class="instagram-link" target="_blank" style="margin-left: 15px;">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" class="instagram-icon">
+                </a>
+            </div>
+        </div>
+        <p class="nameFooter">&copy; 2025 中正資工營-黑神話:悟Code</p>
+        <br>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const searchBtn = document.getElementById('search-btn');
+            const nameInput = document.getElementById('name');
+            const resultDiv = document.getElementById('result');
+            const resultText = document.getElementById('result-text');
+            const loadingDiv = document.getElementById('loading');
+            
+            // API端點
+            const apiUrl = 'api/search.php';
+            
+            searchBtn.addEventListener('click', function() {
+                const name = nameInput.value.trim();
+                
+                if (!name) {
+                    alert('請輸入姓名！');
+                    return;
+                }
+                
+                loadingDiv.style.display = 'block';
+                resultDiv.style.display = 'none';
+                
+                fetch(`${apiUrl}?name=${encodeURIComponent(name)}`)
+                    .then(response => {
+                        if (!response.ok) {
+                            throw new Error('網絡請求失敗');
+                        }
+                        return response.json();
+                    })
+                    .then(data => {
+                        loadingDiv.style.display = 'none';
+                        resultDiv.style.display = 'block';
+                        
+                        if (data.success) {
+                            const person = data.person;
+                            resultDiv.className = 'result success';
+                            resultText.innerHTML = `
+                                <h3 style="color: #ffc107;">恭喜 ${person.name} 已成功報名！</h3>
+                                <p><strong>就讀學校：</strong>${person.school}</p>
+                                <p><strong>報名類型：</strong><span style="font-weight: bold; ${getTypeColor(person.type)}">${person.type}</span></p>
+                                <p><strong>繳費狀態：</strong><span style="font-weight: bold; ${getPaymentStatusColor(person.payment_status)}">${person.payment_status}${person.payment_status === '未繳費' ? ' (繳費期限：6/7)' : ''}</span></p>
+                                <p><strong>報名費用：</strong><span style="font-weight: bold; color: #dc3545;">NT$ ${person.fee}</span></p>
+                                <p style="font-weight: bold;">【請隨時關注最新消息】</p>
+                                <br>
+                                <p style="color: #dc3545; font-weight: bold;">繳費完畢請填寫資料調查表單：<a href="https://forms.gle/zSfD3HvXUgn8h34b8" target="_blank">點擊填寫</a></p>
+                                <br>
+                                <p>若尚未繳費，請於6/7 23:59前繳費，以下為繳費資訊：</p>
+                                <p><strong>銀行代碼：</strong>812(台新銀行)</p>
+                                <p><strong>帳號：</strong>28881022872827</p>
+                                <p><strong>戶名：</strong>葉佳璋</p>
+                                <p style="color: #dc3545; font-weight: bold;">‼️請在備註欄打上學員姓名‼️</p>
+                            `;
+                        } else {
+                            resultDiv.className = 'result failure';
+                            resultText.textContent = data.message || `很抱歉，未找到 ${name} 的報名記錄。`;
+                        }
+                    })
+                    .catch(error => {
+                        console.error('查詢錯誤:', error);
+                        loadingDiv.style.display = 'none';
+                        resultDiv.style.display = 'block';
+                        resultDiv.className = 'result failure';
+                        resultText.textContent = '系統發生錯誤，請稍後再試。';
+                    });
+            });
+            
+            function getTypeColor(type) {
+                switch(type) {
+                    case '早鳥個人報名':
+                        return 'color: #17a2b8;';
+                    case '清寒報名':
+                        return 'color: #28a745;';
+                    default:
+                        return 'color: #6c757d;';
+                }
+            }
+            
+            function getPaymentStatusColor(status) {
+                switch(status) {
+                    case '已繳費':
+                        return 'color: #28a745;';
+                    case '未繳費':
+                        return 'color: #dc3545;';
+                    default:
+                        return 'color: #6c757d;';
+                }
+            }
+            
+            nameInput.addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    searchBtn.click();
+                }
+            });
+            
+        });
+    </script>
+</body>
+</html>

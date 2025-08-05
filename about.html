@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17049495243">
+    </script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'AW-17049495243');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+    <title>關於營隊 - 黑神話:悟Code</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.7.1/gsap.min.js"></script>
+    <script src="animation.js"></script>
+    <script src="script.js"></script>
+    <style>
+        #image-container {
+            position: relative;
+            display: flex;
+            justify-content: center;
+        }
+        .main-image {
+            width: 400px;
+            height: 400px;
+            border: 5px solid transparent;
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+            background-image: linear-gradient(white, white), linear-gradient(45deg, rgba(200, 200, 200, 0.8), rgba(240, 240, 240, 0.8)); /* 漸變淺灰色邊框 */
+            background-clip: padding-box, border-box;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .main-image:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+        }
+        .arrow-button {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%); 
+            background: rgba(255, 255, 255, 0.8);
+            border: none;
+            cursor: pointer;
+            font-size: 24px;
+            z-index: 10; 
+            padding: 10px;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        .arrow-button:hover {
+            background: rgba(255, 255, 255, 1);
+        }
+        #prev {
+            left: 10px;
+        }
+        #next {
+            right: 10px;
+        }
+        .fade {
+            opacity: 0;
+            transition: opacity 0.5s ease-in-out;
+        }
+        .fade.show {
+            opacity: 1; 
+        }
+        .modern-card:hover .card-icon {
+            transform: scale(1.2);
+        }
+
+        @keyframes colorChange {
+            0% { 
+                background: linear-gradient(45deg, #ff4500, #ff8c00, #ffd700);
+                box-shadow: 0 0 30px #ff4500;
+            }
+            25% { 
+                background: linear-gradient(45deg, #ff8c00, #ffd700, #ff4500);
+                box-shadow: 0 0 30px #ff8c00;
+            }
+            50% { 
+                background: linear-gradient(45deg, #ffd700, #ff4500, #ff8c00);
+                box-shadow: 0 0 30px #ffd700;
+            }
+            75% { 
+                background: linear-gradient(45deg, #ff4500, #ff8c00, #ffd700);
+                box-shadow: 0 0 30px #ff4500;
+            }
+            100% { 
+                background: linear-gradient(45deg, #ff8c00, #ffd700, #ff4500);
+                box-shadow: 0 0 30px #ff8c00;
+            }
+        }
+
+        @keyframes flameFlicker {
+            0% { transform: scale(1) rotate(-1deg); }
+            25% { transform: scale(1.02) rotate(1deg); }
+            50% { transform: scale(0.98) rotate(-1deg); }
+            75% { transform: scale(1.01) rotate(1deg); }
+            100% { transform: scale(1) rotate(-1deg); }
+        }
+
+        .color-changing-card {
+            animation: colorChange 3s infinite, flameFlicker 2s infinite;
+            transition: all 0.3s ease;
+            background-size: 300% 300%;
+            border: none !important;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .color-changing-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, rgba(255, 69, 0, 0.2), rgba(255, 140, 0, 0.2));
+            animation: colorChange 3s infinite;
+            z-index: 1;
+        }
+
+        .color-changing-card:hover {
+            transform: scale(1.05);
+            animation-play-state: paused;
+        }
+
+        .color-changing-card .feature-icon,
+        .color-changing-card h3,
+        .color-changing-card p {
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            position: relative;
+            z-index: 2;
+        }
+
+        .color-changing-card .feature-icon {
+            font-size: 3em !important;
+            animation: flameFlicker 1.5s infinite;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container containerNAV">
+          <a class="navbar-brand invisibleTITLE" href="index.html" style="color: black;">黑神話:悟Code</a>
+          <a class="titlePNG" href="index.html"><img src='imgs/wordTitle.png' alt="黑神話:悟Code"></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="news.html">最新消息</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">關於營隊</a></li>
+                <li class="nav-item"><a class="nav-link" href="schedule.html">課程內容</a></li>
+                <li class="nav-item"><a class="nav-link" href="signup.html">報名資訊</a></li>
+                <li class="nav-item"><a class="nav-link" href="search.html">錄取查詢</a></li>
+                <li class="nav-item"><a class="nav-link" href="sponsor.html">贊助店家</a></li>
+                <li class="nav-item"><a class="nav-link" href="https://www.facebook.com/SUMMER.CCUCSIECamp" class="facebook-linkNAV" target="_blank">
+                    <img src="https://i.pinimg.com/736x/7c/2c/f7/7c2cf7fffef6911e76be29bae2c8fb1f.jpg" alt="Facebook" class="facebook-iconNAV"></a></li>
+                <li class="nav-item"><a class="nav-link" href="https://www.instagram.com/2025ccucsiecamp/" class="instagram-linkNAV" target="_blank">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" class="instagram-iconNAV"></a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+    <header class="aboutHeader text-center py-5">
+        <h1 class="fw-bold titleABOUT" style="line-height: unset; position: relative; top: 50%; transform: translateY(-50%);">關於營隊</h1>
+    </header>
+
+    <section class="about-section" data-aos="fade-up">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4">
+                    <div class="image-wrapper parallax-element mt-5">
+                        <div id="image-container">
+                            <img src="imgs/pic1.jpg" alt="營隊活動照片" class="main-image">
+                            <button id="prev" class="arrow-button">←</button>
+                            <button id="next" class="arrow-button">→</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="content-box mt-5">
+                        <div class="feature-grid mt-5">
+                            <div class="feature-item" data-tilt data-aos="fade-up" data-aos-delay="100" style="border: 2px solid #ccc; background-color: antiquewhite; padding: 10px; border-radius: 8px; text-align: center; display: flex; flex-direction: column; align-items: center;">
+                                <div class="feature-icon particle-burst" style="transition: transform 0.3s;">💻</div>
+                                <h3>實作導向</h3>
+                                <p>親手打造專案</p>
+                            </div>
+                            <div class="feature-item" data-tilt data-aos="fade-up" data-aos-delay="200" style="border: 2px solid #ccc; background-color: antiquewhite; padding: 10px; border-radius: 8px; text-align: center; display: flex; flex-direction: column; align-items: center;">
+                                <div class="feature-icon particle-burst" style="transition: transform 0.3s;">🤝</div>
+                                <h3>團隊合作</h3>
+                                <p>培養溝通能力</p>
+                            </div>
+                            <div class="feature-item" data-tilt data-aos="fade-up" data-aos-delay="300" style="border: 2px solid #ccc; background-color: antiquewhite; padding: 10px; border-radius: 8px; text-align: center; display: flex; flex-direction: column; align-items: center;">
+                                <div class="feature-icon particle-burst" style="transition: transform 0.3s;">⚡</div>
+                                <h3>刺激活動</h3>
+                                <p>闖蕩黑神話世界</p>
+                            </div>
+                            <div class="feature-item" data-tilt data-aos="fade-up" data-aos-delay="400" style="border: 2px solid #ccc; background-color: antiquewhite; padding: 10px; border-radius: 8px; text-align: center; display: flex; flex-direction: column; align-items: center;">
+                                <div class="feature-icon particle-burst" style="transition: transform 0.3s;">🚀</div>
+                                <h3>創新思維</h3>
+                                <p>突破自我極限</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="partners-section text-center py-5" data-aos="fade-up" style="background-color: #f8f9fa;">
+        <div class="container">
+            <h2 class="section-title mb-5" style="font-weight: 900; color: #333;">合作課程廠商</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="partner-card" style="background: linear-gradient(135deg, #ff6b6b, #ff8e8e); padding: 2rem; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+                        <img src="imgs/msi.png" alt="MSI" class="partner-logo mb-4" style="max-width: 200px; height: auto;">
+                        <h3 style="color: white; font-weight: 700;">MSI</h3>
+                        <p style="color: white;">全球知名電競品牌，提供頂級電競設備與技術支援，為營隊學員帶來專業的電競體驗與硬體知識。</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="partner-card" style="background: linear-gradient(135deg, #4ecdc4, #45b7d1); padding: 2rem; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+                        <img src="imgs/amd.png" alt="AMD" class="partner-logo mb-4" style="max-width: 200px; height: auto;">
+                        <h3 style="color: white; font-weight: 700;">AMD</h3>
+                        <p style="color: white;">領先的處理器與顯示卡製造商，為營隊提供先進合作課程，讓學員深入了解硬體架構。</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="partner-card" style="background: linear-gradient(135deg, #96ceb4, #88c9a1); padding: 2rem; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+                        <img src="imgs/kingston.png" alt="KINGSTON" class="partner-logo mb-4" style="max-width: 200px; height: auto;">
+                        <h3 style="color: white; font-weight: 700;">KINGSTON</h3>
+                        <p style="color: white;">全球記憶體領導品牌，提供專業的儲存解決方案，協助營隊學員掌握記憶體技術與資料儲存知識。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features-section text-center" data-aos="fade-up">
+        <div class="container">
+            <h2 class="section-title text-center" style="font-weight: 900; color: white;">營隊活動</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="modern-card" data-tilt style="border: 2px solid #d3d3d3; background-color: #f9f9f9;">
+                        <div class="feature-icon card-icon particle-burst" style="transition: transform 0.3s;">🏃</div>
+                        <h3>踏徑逐峰，縱橫丘壑</h3>
+                        <p>定向越野</p>
+                        <div class="progress-line"></div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="modern-card" data-tilt style="border: 2px solid #d3d3d3; background-color: #f9f9f9;">
+                        <div class="feature-icon card-icon particle-burst" style="transition: transform 0.3s;">🕯️</div>
+                        <h3>燭影輕搖，詭事難料</h3>
+                        <p>假案(一)</p>
+                        <div class="progress-line"></div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="modern-card" data-tilt style="border: 2px solid #d3d3d3; background-color: #f9f9f9;">
+                        <div class="feature-icon card-icon particle-burst" style="transition: transform 0.3s;">🎮</div>
+                        <h3>鴻爪細語，尋密踏跡</h3>
+                        <p>RPG</p>
+                        <div class="progress-line"></div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="400">
+                    <div class="modern-card" data-tilt style="border: 2px solid #d3d3d3; background-color: #f9f9f9;">
+                        <div class="feature-icon card-icon particle-burst" style="transition: transform 0.3s;">🏆</div>
+                        <h3>鰲首逐鹿，成仙壹途</h3>
+                        <p>雙闖活動</p>
+                        <div class="progress-line"></div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="500">
+                    <div class="modern-card" data-tilt style="border: 2px solid #d3d3d3; background-color: #f9f9f9;">
+                        <div class="feature-icon card-icon particle-burst" style="transition: transform 0.3s;">👻</div>
+                        <h3>魑魅游吟，莫聞邪鳴</h3>
+                        <p>假案(二)</p>
+                        <div class="progress-line"></div>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="600">
+                    <div class="modern-card" data-tilt style="border: 2px solid #d3d3d3; background-color: #f9f9f9;">
+                        <div class="feature-icon card-icon particle-burst" style="transition: transform 0.3s;">🎲</div>
+                        <h3>六合為骨，四方予禮</h3>
+                        <p>賭場</p>
+                        <div class="progress-line"></div>
+                    </div>
+                </div>
+                <div class="col-md-8 mx-auto" data-aos="fade-up" data-aos-delay="700">
+                    <div class="modern-card color-changing-card" data-tilt style="border: 2px solid #d3d3d3;">
+                        <div class="feature-icon card-icon particle-burst" style="transition: transform 0.3s; font-size: 2em;">🔥</div>
+                        <h3 style="font-size: 1.8em;">步踏梅花，通明庇佑</h3>
+                        <p style="font-size: 1.4em;">營火晚會</p>
+                        <div class="progress-line"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container" style="background-color: #f8f9fa; background-image: url('imgs/BLACK.jpg'); background-size: cover;">
+            <a class="mt-5" href="imgs/CAMPschedule.png" target="_blank">
+                <img src="imgs/CAMPschedule.png" alt="營隊時間表" class="img-fluid mt-5" style="height: 800px; width: auto;">
+            </a>
+            <div class="mt-5">&nbsp;</div>
+        </div>
+    </section>
+
+    <footer class="footer text-center">
+        <div class="container">
+            <div class="social-icons d-flex justify-content-center">
+                <a href="https://www.facebook.com/SUMMER.CCUCSIECamp" class="facebook-link" target="_blank">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook" class="facebook-icon">
+                </a>
+                <a href="https://www.instagram.com/2025ccucsiecamp/" class="instagram-link" target="_blank" style="margin-left: 15px;">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" class="instagram-icon">
+                </a>
+            </div>
+        </div>
+        <p class="nameFooter">&copy; 2025 中正資工營-黑神話:悟Code</p>
+        <br>
+    </footer>
+
+<script>
+    const images = ["imgs/pic1.JPG", "imgs/pic2.JPG", "imgs/pic3.JPG", "imgs/pic4.JPG", "imgs/pic5.JPG", "imgs/pic6.JPG", "imgs/pic7.JPG", "imgs/pic8.JPG", "imgs/pic9.JPG"];
+    const container = document.getElementById('image-container');
+    const imgElement = container.getElementsByTagName('img')[0];
+    let index = 0;
+
+    function updateImage() {
+        imgElement.src = images[index];
+    }
+
+    document.getElementById('prev').addEventListener('click', () => {
+        index = (index - 1 + images.length) % images.length;
+        updateImage();
+    });
+
+    document.getElementById('next').addEventListener('click', () => {
+        index = (index + 1) % images.length;
+        updateImage();
+    });
+</script>
+</body>
+</html>
